@@ -1,0 +1,1 @@
+{"description":"His Plan — Faith & Found: a Christian dating community. Trust His plan.","engines":{"node":">=22.5.0"},"main":"server.js","name":"his-plan-faith-and-found","private":true,"scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
