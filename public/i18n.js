@@ -16,22 +16,22 @@ window.I18N = {
     foundersKicker: 'From the founders',
     foundersTitle: 'Meet the founders — Jaime & Vie',
     storyP1:
-      'Jaime and I met online, on a Christian dating site — and we are not shy to say so; it is who we are. When we met, I was plain about one thing from the very start: my identity in Christ was non-negotiable — who I am in Him. The word “Christian” has lost its value these days, but who we are in Christ has not. On both sides we prayed — and our families and friends prayed with us. God answered.',
+'On both sides we prayed — and our families and friends prayed with us. My identity in Christ was non-negotiable — who I am in Him. God answered.',
     storyP2:
-      'Jaime says that after a week of asking God to bring him his wife, I came. Everything moved quickly, and at times it felt too good to be true. But a year into our marriage, we are still good — still grateful, still sure.',
+'Jaime says that after a week of asking God to bring him his wife, God answered. A year into our marriage, we are still good — still grateful, still sure.',
     storyP3:
-      'On paper, there was no way we were ever going to meet: a busy chef and a busy teacher, living in different cities, speaking different languages, with schedules that never lined up. There was no way — it was only God who did it.',
+'It was only God who did it.',
     storyP4:
       'That is why Faith & Found exists: for everyone holding their non-negotiable, and trusting God with the rest.',
     foundersSignoff: '— Jaime & Vie, founders of His Plan — Faith & Found',
-    whyOnlineKicker: 'Why online?',
-    whyOnlineTitle: 'Meeting online, without shame',
+    whyOnlineKicker: 'In His timing',
+    whyOnlineTitle: 'God knows where to find you',
     whyOnlineP1:
-      'Meeting online has always been frowned upon — but things are changing. People are busy. Some churches are small. Many of us live far from home, in other countries and other cities. We live in the 21st century, and meeting online is simply the way to go.',
+      'People are busy. Some churches are small. Many of us live far from home, in other countries and other cities, speaking different languages, with schedules that never seem to line up. None of that limits God.',
     whyOnlineP2:
-      'And no one should have to hide it: too many people are shy to even admit they met online, afraid of being judged. There is no shame in where God chose to bring two people together.',
+      'Distance and language are no obstacle for Him. Keep praying, keep trusting, and hold on to your non-negotiable — who you are in Christ.',
     whyOnlineP3:
-      'Ever heard of arranged marriages? Meeting online is the new arranged marriage — only this time, you get to choose.',
+      'In His timing, God knows where to find you, and He brings the right people together.',
     howItWorksKicker: 'How it works',
     howItWorksTitle: 'Three simple steps',
     step1Title: 'Create your profile',
@@ -191,22 +191,22 @@ window.I18N = {
     foundersKicker: 'De los fundadores',
     foundersTitle: 'Conoce a los fundadores — Jaime & Vie',
     storyP1:
-      'Jaime y yo nos conocimos en línea, en un sitio de citas cristiano — y no nos da vergüenza decirlo; es lo que somos. Cuando nos conocimos, fui clara en una cosa desde el principio: mi identidad en Cristo no era negociable — quién soy en Él. La palabra “cristiano” ha perdido su valor en estos días, pero quiénes somos en Cristo no. En ambos lados oramos — y nuestras familias y amigos oraron con nosotros. Dios respondió.',
+      'En ambos lados oramos — y nuestras familias y amigos oraron con nosotros. Mi identidad en Cristo no era negociable — quién soy en Él. Dios respondió.',
     storyP2:
-      'Jaime dice que después de una semana de pedirle a Dios que le trajera a su esposa, llegué yo. Todo avanzó rápido, y a veces se sentía demasiado bueno para ser verdad. Pero después de un año de matrimonio, seguimos bien — agradecidos y seguros.',
+      'Jaime dice que después de una semana de pedirle a Dios que le trajera a su esposa, Dios respondió. Después de un año de matrimonio, seguimos bien — agradecidos y seguros.',
     storyP3:
-      'En el papel, no había manera de que alguna vez nos conociéramos: un chef muy ocupado y una maestra muy ocupada, viviendo en ciudades diferentes, hablando idiomas diferentes, con horarios que nunca coincidían. No había manera — solo Dios lo hizo.',
+      'Solo Dios lo hizo.',
     storyP4:
       'Por eso existe Faith & Found: para todos los que mantienen su no negociable, y confían el resto a Dios.',
     foundersSignoff: '— Jaime & Vie, fundadores de His Plan — Faith & Found',
-    whyOnlineKicker: '¿Por qué en línea?',
-    whyOnlineTitle: 'Conocerse en línea, sin vergüenza',
+    whyOnlineKicker: 'En Su tiempo',
+    whyOnlineTitle: 'Dios sabe dónde encontrarte',
     whyOnlineP1:
-      'Conocerse en línea siempre ha sido mal visto — pero las cosas están cambiando. La gente está ocupada. Algunas iglesias son pequeñas. Muchos vivimos lejos de casa, en otros países y otras ciudades. Vivimos en el siglo XXI, y conocerse en línea es simplemente el camino de hoy.',
+      'La gente está ocupada. Algunas iglesias son pequeñas. Muchos vivimos lejos de casa, en otros países y otras ciudades, hablando idiomas diferentes, con horarios que nunca coinciden. Nada de eso limita a Dios.',
     whyOnlineP2:
-      'Y nadie debería tener que ocultarlo: demasiadas personas se sienten avergonzadas de admitir que se conocieron en línea, por miedo a ser juzgadas. No hay vergüenza en el lugar donde Dios decidió unir a dos personas.',
+      'La distancia y el idioma no son un obstáculo para Él. Sigue orando, sigue confiando y mantén tu no negociable — quién eres en Cristo.',
     whyOnlineP3:
-      '¿Has oído hablar de los matrimonios arreglados? Conocerse en línea es el nuevo matrimonio arreglado — solo que esta vez, tú eliges.',
+      'En Su tiempo, Dios sabe dónde encontrarte y une a las personas correctas.',
     howItWorksKicker: 'Cómo funciona',
     howItWorksTitle: 'Tres pasos sencillos',
     step1Title: 'Crea tu perfil',
