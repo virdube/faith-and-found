@@ -50,9 +50,9 @@ window.I18N = {
     safety3:
       "When you meet someone in person, let your church family know who you're meeting and where — and take your time.",
     premiumKicker: 'Premium',
-    premiumTitle: 'His Plan Premium — coming with the full launch',
-    premiumIntro:
-      'When Faith & Found opens its doors fully, members will be able to go Premium: a little extra help to be seen, and to see clearly who God may be bringing your way. Nothing changes about the heart of the site — faith stays at the centre for everyone.',
+    premiumTitle: 'His Plan Premium — coming soon',
+premiumIntro:
+      'Soon, members will be able to go Premium: a little extra help to be seen, and to see clearly who God may be bringing your way. Nothing changes about the heart of the site — faith stays at the centre for everyone.',
     premium1Title: 'See who already likes you',
     premium1Body:
       'No more guessing — see everyone who has already tapped Like on your profile, and be the first to say hello.',
@@ -64,7 +64,7 @@ window.I18N = {
     premium4Title: 'Priority messages',
     premium4Body:
       "Your messages rise to the top of your matches' inboxes, so a kind first hello is never buried.",
-    premiumNote: 'Premium arrives with the full launch — until then, everything here is free for everyone.',
+    premiumNote: 'Premium is coming soon — for now, everything here is free for everyone.',
     createProfileCta: 'Create your profile',
     signInCta: 'Sign in',
     welcomeFootnote:
@@ -225,9 +225,9 @@ window.I18N = {
     safety3:
       'Cuando conozcas a alguien en persona, avisa a tu familia de la iglesia a quién vas a conocer y dónde — y tómate tu tiempo.',
     premiumKicker: 'Premium',
-    premiumTitle: 'His Plan Premium — llega con el lanzamiento completo',
+    premiumTitle: 'His Plan Premium — muy pronto',
     premiumIntro:
-      'Cuando Faith & Found abra sus puertas por completo, los miembros podrán hacerse Premium: una pequeña ayuda extra para ser vistos, y para ver con claridad a quién Dios puede estar acercando a tu vida. Nada cambia en el corazón del sitio — la fe sigue en el centro para todos.',
+      'Muy pronto, los miembros podrán hacerse Premium: una pequeña ayuda extra para ser vistos, y para ver con claridad a quién Dios puede estar acercando a tu vida. Nada cambia en el corazón del sitio — la fe sigue en el centro para todos.',
     premium1Title: 'Ve quién ya te dio Me gusta',
     premium1Body:
       'Sin adivinanzas — ve a todos los que ya tocaron Me gusta en tu perfil, y sé el primero en saludar.',
@@ -239,7 +239,7 @@ window.I18N = {
     premium4Title: 'Mensajes prioritarios',
     premium4Body:
       'Tus mensajes suben a la parte superior de la bandeja de tus matches, para que un primer saludo amable nunca quede enterrado.',
-    premiumNote: 'Premium llega con el lanzamiento completo — hasta entonces, todo aquí es gratis para todos.',
+    premiumNote: 'Premium llega muy pronto — por ahora, todo aquí es gratis para todos.',
     createProfileCta: 'Crea tu perfil',
     signInCta: 'Iniciar sesión',
     welcomeFootnote:
